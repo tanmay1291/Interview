@@ -1,0 +1,104 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+.login-page{
+    display: flex;
+        font-family: 'Inter', sans-serif;
+}
+
+.hero-image{
+    width : 624.38px;
+    height: 936px;
+}
+
+.hero-form{
+    flex: 1;
+    justify-content: center;
+    text-align: center;
+    margin-top: 198px;
+}
+
+.heading{
+    display: flex;
+    justify-content: center;
+    /* width: 299.25px; */
+     gap: 34px;
+}
+
+.heading h1{
+    font-size: 40px;
+    font-weight: 700;
+    color: #7F56D9;
+    padding : 5px;
+}
+#login-heading{
+    border-bottom : 3px solid #7F56D9;
+}
+
+.heading h1 span{
+    color : #7F56D945;
+    border : none;
+}
+
+.input-tags{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+    /* align-items: center; */
+    margin-top: 110px;
+    min-width: 486.19px;
+    align-items: center;
+    
+}
+
+.input-tags input{
+    width: 50%;
+    font-size: 26px;
+    font-weight : 400;
+    gap: 10px;
+    /* color : #CBCBCB; */
+    border: none;
+    padding : 5px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #7F56D945;
+    margin-bottom: 30px;
+    line-height: 100%;
+}
+.input-tags input::placeholder{
+    color : #CBCBCB;
+
+}
+    
+
+
+.forgot-password{
+    display: flex;
+    justify-content: flex-end;
+    width: 50%;
+    margin-bottom: 30px;
+    margin-top: -25px;
+    color: #CBCBCB;
+}
+
+
+button{
+    width:486px;
+    height: 59.63px;
+    padding: 10.12px 209.05px;
+    background-color: #7F56D9;
+    color: white;
+    font-size: 26px;
+    margin-top: 195px;
+    border: none;
+}
+
+.signup-link{
+    margin-top: 27.37px;
+    color: #CBCBCB;
+}
+
+.signup-link span{
+    color: #7F56D9;
+}
+
